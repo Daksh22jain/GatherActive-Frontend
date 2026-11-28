@@ -1,0 +1,17 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/admin/page": "/admin",
+  "/events/page": "/events",
+  "/favicon.ico/route": "/favicon.ico",
+  "/login/page": "/login",
+  "/notifications/page": "/notifications",
+  "/organizer/events/[eventId]/checkin/page": "/organizer/events/[eventId]/checkin",
+  "/organizer/events/new/page": "/organizer/events/new",
+  "/organizer/page": "/organizer",
+  "/page": "/",
+  "/register/page": "/register",
+  "/student/page": "/student",
+  "/student/registrations/page": "/student/registrations",
+  "/teams/page": "/teams"
+}
